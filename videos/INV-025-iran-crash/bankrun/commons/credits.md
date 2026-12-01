@@ -1,0 +1,12 @@
+# Wikimedia Commons candidates for: bank run 1931 crowd
+
+- c01.jpg: File:Bank Run in Michigan, USA, February 1933.jpg | Photographer not credited. | Public domain | https://commons.wikimedia.org/wiki/File:Bank_Run_in_Michigan,_USA,_February_1933.jpg | 587x477
+- c02.jpg: File:War of wealth bank run poster.jpg | Strobridge &amp; Co. Lith. | Public domain | https://commons.wikimedia.org/wiki/File:War_of_wealth_bank_run_poster.jpg | 2479x1829
+- c03.jpg: File:Panic of 1873 bank run.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Panic_of_1873_bank_run.jpg | 1185x1536
+- c04.jpg: File:American union bank.gif | National Archives Photo | Public domain | https://commons.wikimedia.org/wiki/File:American_union_bank.gif | 2841x2217
+- c05.jpg: File:Bundesarchiv Bild 102-12023, Berlin, Bankenkrach, Andrang bei der Sparkasse.jpg | Georg Pahl | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12023,_Berlin,_Bankenkrach,_Andrang_bei_der_Sparkasse.jpg | 792x528
+- c06.jpg: File:Huge crowds surround the All Night And Day Bank on the corner of Spring Street and Sixth Street, April, 1910 (CHS-5768).jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Huge_crowds_surround_the_All_Night_And_Day_Bank_on_the_corner_of_Spring_Street_and_Sixth_Street,_April,_1910_(CHS-5768).jpg | 4690x2474
+- c07.jpg: File:The war of wealth LCCN2014636144.jpg | Strobridge &amp; Co. Lith.; Dazey, Charles Turner, 1855-1938.; Litt, Jacob. | Public domain | https://commons.wikimedia.org/wiki/File:The_war_of_wealth_LCCN2014636144.jpg | 2770x2099
+- c08.jpg: File:The war of wealth LCCN2014636144.tif | Strobridge &amp; Co. Lith.; Dazey, Charles Turner, 1855-1938.; Litt, Jacob. | Public domain | https://commons.wikimedia.org/wiki/File:The_war_of_wealth_LCCN2014636144.tif | 2770x2099
+- c09.jpg: File:The Farm Boys Raid the Old Gang Swimmin' Hole (Baer cartoon).jpg | John Miller Baer | Public domain | https://commons.wikimedia.org/wiki/File:The_Farm_Boys_Raid_the_Old_Gang_Swimmin%27_Hole_(Baer_cartoon).jpg | 3176x2634
+- c10.jpg: File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 29 May 1841 (519eca04-87d9-48c9-a907-87c1a668d399).jpg | Fanny (Appleton) Longfellow (1817-1861) | Public domain | https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_29_May_1841_(519eca04-87d9-48c9-a907-87c1a668d399).jpg | 6062x3801
