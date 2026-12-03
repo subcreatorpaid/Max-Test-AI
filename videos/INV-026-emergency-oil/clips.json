@@ -1,0 +1,146 @@
+[
+{
+"code": "B004",
+"query": "oil tanker ship sea",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B038",
+"query": "oil refinery industry",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B044",
+"query": "gas station fuel nozzle",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B048",
+"query": "oil tanker ship",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B052",
+"query": "oil pipeline",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B061",
+"query": "container ship ocean aerial",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B062",
+"query": "oil pumpjack",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B063",
+"query": "stock market trading screen",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B077",
+"query": "industrial pipes valve",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B083",
+"query": "supermarket shopping cart",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B091",
+"query": "tanker ship sunset",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B095",
+"query": "Tehran city",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B096",
+"query": "bazaar market spices",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B103",
+"query": "gas pump price",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B105",
+"query": "truck highway",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B106",
+"query": "airplane take off",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B113",
+"query": "refueling car",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B117",
+"query": "oil storage tanks",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B001",
+"query": "oil storage tank farm aerial",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B032",
+"query": "hurricane storm satellite",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B031",
+"query": "oil fire smoke",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B058",
+"query": "navy ship sea",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B087",
+"query": "warship ocean",
+"n": 4,
+"min_seconds": 6
+},
+{
+"code": "B114",
+"query": "traffic jam cars",
+"n": 4,
+"min_seconds": 6
+}
+]
