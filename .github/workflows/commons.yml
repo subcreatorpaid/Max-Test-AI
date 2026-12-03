@@ -17,7 +17,7 @@ jobs:
       - run: |
           for f in $(git diff --name-only HEAD~1 HEAD -- 'videos/**/commons/request.json'); do
             d=$(dirname $f); q=$(python -c "import json;print(json.load(open('$f'))['q'])"); n=$(python -c "import json;print(json.load(open('$f')).get('n',12))")
-            python scripts/commons_photos.py "$d" "$q" "$n"
+            python scripts/commons_photos.py "$d" "$q" "$n" || echo "FAILED $d"; sleep 4
           done
       - run: |
           git config user.name "github-actions[bot]"
