@@ -7,7 +7,7 @@ out.mkdir(parents=True, exist_ok=True)
 UA={'User-Agent':'history-invoice-pipeline/1.0 (github actions)'}
 def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
 api='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(dict(action='query',generator='search',gsrsearch=q+' filetype:bitmap',gsrnamespace=6,gsrlimit=40,prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=1600,format='json'))
-pages=sorted(json.loads(get(api))['query']['pages'].values(),key=lambda p:p.get('index',0))
+pages=sorted(json.loads(get(api)).get('query',{}).get('pages',{}).values(),key=lambda p:p.get('index',0))
 cred=['# Wikimedia Commons candidates for: '+q,'']; k=0
 for p in pages:
     ii=p['imageinfo'][0]; md=ii.get('extmetadata',{})
